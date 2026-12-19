@@ -22,7 +22,7 @@ A Rose container is a folder that keeps one piece of work together with everythi
 |---|---|
 | [`rosedoc/SPEC.md`](rosedoc/SPEC.md) | the `.rosedoc` format specification |
 | [`rosedoc/rosedoc_cabs.py`](rosedoc/rosedoc_cabs.py) | the shared cabinet library, with `notechips.py`, `chipstore.py`, `connections.py`, and `find.py` |
-| [`rosedoc/rosedoc.py`](rosedoc/rosedoc.py) | command-line reader, search, and writer for a deck of `.rosedoc` cards: `ls`, `show`, `search`, `links`, `check`, `new`, `note`, `link` |
+| [`rosedoc/rosedoc.py`](rosedoc/rosedoc.py) | command-line reader, search, and writer for a deck of `.rosedoc` cards: `ls`, `show`, `search`, `links`, `check`, `new`, `note`, `link` ([ROSEDOC-CLI.md](rosedoc/ROSEDOC-CLI.md)) |
 | [`rosedoc/rosewrite.py`](rosedoc/rosewrite.py) | command-line writer that only adds notes, threads, fields, and pins ([ROSEWRITE.md](rosedoc/ROSEWRITE.md)) |
 | [`rosedoc/examples/`](rosedoc/examples/) | two example cards; the second is the target of the links on the first |
 | `rosedoc/test_rosewrite.py`, `rosedoc/test_rosedoc_cli.py` | tests (11 and 13) |
