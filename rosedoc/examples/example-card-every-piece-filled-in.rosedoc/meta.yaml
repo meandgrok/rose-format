@@ -1,0 +1,41 @@
+io:
+  fields:
+    - type: input
+      label: kind
+      value: example card
+    - type: textbox
+      label: summary
+      value: |
+        A textbox field holds several lines.
+        Like this second line.
+    - type: bool
+      label: is-example
+      value: true
+    - type: time
+      label: written
+      value: 1795104000
+cu:
+  fields:
+    - type: input
+      label: aka
+      value: "the every-piece card, the sample"
+ab:
+  fields:
+    - type: input
+      label: suspects
+      value: "nobody, it is an example"
+dx:
+  fields:
+    - type: input
+      label: written-with
+      value: dbx.py
+tps:
+  stamps:
+    - id: created-1795105954
+      title: created
+      at: 1795105954
+      grain: day
+    - id: example-written-1795064400
+      title: example written
+      at: 1795064400
+      grain: day

@@ -1,0 +1,22 @@
+next: 4
+thoughts:
+  - id: example
+    at: 1795105955
+    leaf: example
+  - id: how-to
+    at: 1795105955
+    leaf: how-to
+  - id: agents
+    at: 1795105956
+    leaf: agents
+threads:
+  - id: "example*shows>every-piece"
+    at: 1795105957
+    from: example
+    rel: shows
+    to: every-piece
+  - id: "crate.78B05B188E112656*related to>crate.14E0BACF70950F2B"
+    at: 1795105957
+    from: crate.78B05B188E112656
+    rel: related to
+    to: crate.14E0BACF70950F2B

@@ -1,0 +1,44 @@
+---
+note_id: n-io.45CAC5FCEFCFDA2F
+house: io
+title: "A fact (IO, Librarian)"
+classification: fact
+date: 1795105957
+---
+IO notes hold facts about the card's subject.
+=====
+---
+note_id: n-cu.BA9B4A60D274FF64
+house: cu
+title: "A game note (CU, Gamemaker)"
+classification: lore
+date: 1795105957
+---
+CU notes hold game, lore and alias notes.
+=====
+---
+note_id: n-ab.0FB253CBE62094E1
+house: ab
+title: "A clue (AB, Detective)"
+classification: lead
+date: 1795105958
+---
+AB notes hold clues, leads and suspects.
+=====
+---
+note_id: n-dx.E1B686F84668C341
+house: dx
+title: "A build note (DX, Developer)"
+classification: tech
+date: 1795105958
+---
+DX notes hold build and tech notes.
+=====
+---
+note_id: n-tps.8CF410EF13AA67CB
+house: tps
+title: "A time note (TPS, Stamps)"
+classification: when
+date: 1795105958
+---
+TPS notes go with the card's time stamps.
